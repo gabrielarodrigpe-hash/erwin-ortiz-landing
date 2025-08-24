@@ -1,0 +1,90 @@
+style.css 
+
+/* Estilos generales */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  line-height: 1.6;
+  color: #333;
+  background: #f9f9f9;
+}
+
+/* Hero */
+.hero {
+  background: linear-gradient(to right, #0077ff, #00c6ff);
+  color: white;
+  text-align: center;
+  padding: 4rem 2rem;
+}
+
+.hero h1 span {
+  color: #ffea00;
+}
+
+.btn {
+  background: #ffea00;
+  color: #000;
+  padding: 0.8rem 1.5rem;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* Beneficios */
+.beneficios {
+  padding: 3rem 2rem;
+  text-align: center;
+}
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.card {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  flex: 1 1 250px;
+}
+
+/* Suscripción */
+.suscripcion {
+  background: #0077ff;
+  color: white;
+  text-align: center;
+  padding: 3rem 2rem;
+}
+
+.suscripcion input {
+  padding: 0.8rem;
+  width: 250px;
+  border: none;
+  border-radius: 5px;
+}
+
+.suscripcion button {
+  padding: 0.8rem 1.5rem;
+  margin-left: 0.5rem;
+  border: none;
+  background: #ffea00;
+  color: #000;
+  font-weight: bold;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 2rem;
+  background: #222;
+  color: white;
+}
+footer a {
+  color: #00c6ff;
+  text-decoration: none;
+}

@@ -1,0 +1,56 @@
+index.html 
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Erwin Ortiz - Trading para Principiantes</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Hero -->
+  <header class="hero">
+    <h1>🚀 Bienvenido a la Academia de Trading de <span>Erwin Ortiz</span></h1>
+    <p>Aprende Trading Básico GRATIS, obtén tu ebook exclusivo y accede a formación avanzada.</p>
+    <a href="#suscripcion" class="btn">Unirme Gratis</a>
+  </header>
+
+  <!-- Beneficios -->
+  <section class="beneficios">
+    <h2>Lo que encontrarás aquí</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>📈 Clases Gratis</h3>
+        <p>Trading básico para principiantes, 100% gratuito.</p>
+      </div>
+      <div class="card">
+        <h3>📘 Ebook Exclusivo</h3>
+        <p>Una guía práctica para empezar con el pie derecho.</p>
+      </div>
+      <div class="card">
+        <h3>💎 Sala Premium</h3>
+        <p>Formación avanzada y atención 1 a 1 con Erwin Ortiz.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Suscripción -->
+  <section id="suscripcion" class="suscripcion">
+    <h2>Únete ahora 🚀</h2>
+    <p>Regístrate para recibir clases gratis, el ebook y acceso exclusivo.</p>
+    <form>
+      <input type="email" placeholder="Tu correo electrónico" required>
+      <button type="submit">Suscribirme</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Erwin Ortiz. Todos los derechos reservados.</p>
+    <p>Sígueme en Instagram 👉 <a href="https://instagram.com/Holderwin1910" target="_blank">@Holderwin1910</a></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
